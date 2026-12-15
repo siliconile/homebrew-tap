@@ -1,6 +1,6 @@
 cask "harf" do
-  version "0.5.2"
-  sha256 "18f1635c5ce9227c0333f6853d8fd31515793326fe9dd17cb403a3fc1af3672d"
+  version "0.6.0"
+  sha256 "6d27e5be681117cf66ee7770ed627c8f0713a4b451104f1139d5b648ee7571a5"
 
   arch arm: "arm64"
 
